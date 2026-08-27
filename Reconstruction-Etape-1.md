@@ -784,6 +784,8 @@ Avant de continuer :
 - [ ] `Lunalasta` apparaît à l'écran ;
 - [ ] le compteur `Temps` augmente chaque seconde.
 
+![alt text](image.png)
+
 > [!TIP]
 > Si ces quatre points sont validés, **Reconstruction — Étape 1 est terminée**.
 
