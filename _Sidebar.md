@@ -5,7 +5,7 @@
 ### Fondations
 
 - [[1. Projet LÖVE2D minimal|Reconstruction-Etape-1]]
-- 2. Thème graphique *(à venir)*
+- [[2. Thème graphique|Reconstruction-Etape-2]]
 - 3. Premiers composants UI *(à venir)*
 
 ### Combat
