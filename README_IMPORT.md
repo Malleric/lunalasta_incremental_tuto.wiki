@@ -1,28 +1,17 @@
-# Import GitHub Wiki — Étape 2
+# Import GitHub Wiki — Étape 3
 
-Contenu :
+Copie ces fichiers dans ton dépôt Wiki :
 
 ```text
 Home.md
 _Sidebar.md
-Reconstruction-Etape-2.md
-```
-
-Copie ces fichiers dans le dépôt Wiki GitHub.
-
-Exemple :
-
-```powershell
-git clone https://github.com/UTILISATEUR/DEPOT.wiki.git
-cd DEPOT.wiki
+Reconstruction-Etape-3.md
 ```
 
 Puis :
 
 ```powershell
 git add .
-git commit -m "docs: add reconstruction step 2"
+git commit -m "docs: add Lunalasta reconstruction step 3"
 git push
 ```
-
-Si `Home.md` et `_Sidebar.md` existent déjà, les versions fournies ici ajoutent simplement l'étape 2 à la navigation.
