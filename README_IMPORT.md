@@ -1,17 +1,30 @@
-# Import GitHub Wiki — Étape 3
+# Import GitHub Wiki — Reconstruction Étape 4 régénérée
 
-Copie ces fichiers dans ton dépôt Wiki :
+Cette version remplace l'ancienne Étape 4.
+
+Elle tient compte de la nouvelle direction :
+
+```text
+- Lyséria comme première alliée
+- position middle/back
+- sprites 2D
+- spritesheet évolutive
+- première frame affichée avec Quad
+- Lunalasta visible mais non ciblable dans les prochaines étapes
+```
+
+Fichiers :
 
 ```text
 Home.md
 _Sidebar.md
-Reconstruction-Etape-3.md
+Reconstruction-Etape-4.md
 ```
 
-Puis :
+Copie-les dans ton dépôt `.wiki.git`.
 
 ```powershell
 git add .
-git commit -m "docs: add Lunalasta reconstruction step 3"
+git commit -m "docs: regenerate reconstruction step 4 with 2D sprites"
 git push
 ```
