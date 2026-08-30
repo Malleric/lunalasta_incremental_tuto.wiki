@@ -987,6 +987,8 @@ Avant de continuer :
 - [ ] une barre ennemie rouge est visible ;
 - [ ] modifier `mana`, `hp` ou `enemyHp` modifie la largeur des barres.
 
+![alt text](image-2.png)
+
 > [!TIP]
 > Si tous ces points fonctionnent, **Reconstruction — Étape 3 est terminée**.
 
