@@ -778,6 +778,8 @@ Avant de continuer :
 - [ ] le panneau possède une bordure ;
 - [ ] une lune simple apparaît à l'écran.
 
+![alt text](image-1.png)
+
 > [!TIP]
 > Si tous ces points fonctionnent, **Reconstruction — Étape 2 est terminée**.
 
