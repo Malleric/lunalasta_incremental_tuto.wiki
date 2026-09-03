@@ -8,7 +8,7 @@
 - [[2. Thème graphique|Reconstruction-Etape-2]]
 - [[3. Composants UI|Reconstruction-Etape-3]]
 - [[4. Entité 2D — Lyséria|Reconstruction-Etape-4]]
-- 5. Groupe et positions *(à venir)*
+- [[5. Groupe et positions|Reconstruction-Etape-5]]
 
 ### Terrain & Combat
 
@@ -20,14 +20,15 @@
 ### Sprites
 
 - Frame statique ✅
+- Formation du groupe ✅
 - Animation idle *(à venir)*
 - Animation attaque *(à venir)*
 - Hit / down *(à venir)*
 
 ### Lunalasta
 
-- Présence terrain *(étape 5)*
-- Non ciblable
+- Présence terrain ✅
+- Non ciblable ✅
 - Mana *(à venir)*
 - Soins *(à venir)*
 - Boucliers *(à venir)*

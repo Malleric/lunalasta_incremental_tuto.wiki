@@ -1,16 +1,16 @@
-# Import GitHub Wiki — Reconstruction Étape 4 régénérée
+# Import GitHub Wiki — Reconstruction Étape 5
 
-Cette version remplace l'ancienne Étape 4.
-
-Elle tient compte de la nouvelle direction :
+Cette étape ajoute :
 
 ```text
-- Lyséria comme première alliée
-- position middle/back
-- sprites 2D
-- spritesheet évolutive
-- première frame affichée avec Quad
-- Lunalasta visible mais non ciblable dans les prochaines étapes
+- party = {}
+- table.insert()
+- ipairs()
+- formation front/middle/back/support
+- Lyséria en middle
+- Lunalasta visible en support
+- targetable = false pour Lunalasta
+- countsForDefeat pour préparer la condition de défaite
 ```
 
 Fichiers :
@@ -18,13 +18,6 @@ Fichiers :
 ```text
 Home.md
 _Sidebar.md
-Reconstruction-Etape-4.md
-```
-
-Copie-les dans ton dépôt `.wiki.git`.
-
-```powershell
-git add .
-git commit -m "docs: regenerate reconstruction step 4 with 2D sprites"
-git push
+Reconstruction-Etape-5.md
+README_IMPORT.md
 ```
